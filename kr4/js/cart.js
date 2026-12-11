@@ -1,4 +1,4 @@
-const cartKey = 'kr4-js-shop-cart';
+const cartKey = 'fab-archive-kr4-js-shop-cart';
 const cartCounter = document.querySelector('.cart-counter');
 const cartList = document.querySelector('#cart-list');
 const cartEmpty = document.querySelector('#cart-empty');
